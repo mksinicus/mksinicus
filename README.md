@@ -5,9 +5,11 @@
   Commodus.
 - Currently unaffiliated. M.A. in Linguistics, the Chinese University of Hong
   Kong. B.A. in Linguistics, Shanghai International Studies University. I do
-  generative syntax.
+  generative syntax. A Latinist I am by avocation.
 - Programming-ish languages (by usage): Nushell, Typst, Python, SCSS, GNU/R,
   Rust, LaTeX
+- Natural(-ish) languages: Latin, Latino Sine Flexione, Neolatino, Yue Chinese,
+  Mandarin Chinese, English, Japanese, Lojban.
 - OS: Pop!_OS 22.04, will switch to 26.04 once COSMIC DE looks good to me
 - Shell: Nushell
 - Modal Editor: Helix/Mitos
