@@ -1,9 +1,11 @@
 ### Greetings 👋 Salvēte
 
 - *mksinicus* stands for Marcus Sinicius Commodus. In full, late imperial
-  style _tria nomina_: Marcus Aurelius Sinicius Numerii Filius Brutus Commodus.
-- M.A. in Linguistics, the Chinese University of Hong Kong. B.A. in Linguistics,
-  Shanghai International Studies University. I do generative syntax.
+  style _tria nomina_: Marcus Aurelius Sinicius Numerii Filius Brutus
+  Commodus.
+- Currently unaffiliated. M.A. in Linguistics, the Chinese University of Hong
+  Kong. B.A. in Linguistics, Shanghai International Studies University. I do
+  generative syntax.
 - Programming-ish languages (by usage): Nushell, Typst, Python, SCSS, GNU/R,
   Rust, LaTeX
 - OS: Pop!_OS 22.04, will switch to 26.04 once COSMIC DE looks good to me
