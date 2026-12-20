@@ -1,17 +1,15 @@
 ### Greetings 👋 Salvēte
 
-- *mksinicus* stands for Marcus Sinicius Commōtus. In full _tria nomina_: M. Sinicius N.F. Commōtus Oculātus.
-- ~~Icon's a *voiceless lateral fricative* symbol in IPA, in Noto Sans Mono.~~
-- I am a postgraduate student of linguistics. I do generative syntax. I'm fascinated by linguistic typology.
-- I am learning Rust in order to create modern, reliable utilities. I used to
-  write C, but haven't practiced it for years. I use Python only for school 
-  projects. I use GNU/R for statistic computing and visualization. I am a TeX user. I find Typst very promising.
-- OS: Pop!_OS 22.04, will switch to 24.04 once COSMIC gets 1.0
+- *mksinicus* stands for Marcus Sinicius Commodus. In full, late imperial
+  style _tria nomina_: Marcus Aurelius Sinicius Numerii Filius Brutus Commodus.
+- M.A. in Linguistics, the Chinese University of Hong Kong. B.A. in Linguistics,
+  Shanghai International Studies University. I do generative syntax.
+- Programming-ish languages (by usage): Nushell, Typst, Python, SCSS, GNU/R,
+  Rust, LaTeX
+- OS: Pop!_OS 22.04, will switch to 26.04 once COSMIC DE looks good to me
 - Shell: Nushell
-- Modal Editor: Helix
-- IDE (only when I have to): VS Codium
-- Pronouns: He/him or whatever you'd like to use (I don't care whatsoever;
-  grammatical gender is but a linguistic concern)
+- Modal Editor: Helix/Mitos
+- Pronouns: He/him
 - PGP fingerprint: `AB7F 94A9 EAF8 8C3C E971  3088 6300 63DC AE21 BF88`
 
 <!--
