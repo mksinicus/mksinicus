@@ -1,6 +1,6 @@
 ### Greetings 👋 Salvēte
 
-- *mksinicus* stands for Marcus Sinicius Commodus. In full, late imperial
+- *mksinicus* stands for Marcus Sinicius Kommodus. In full, late imperial
   style _tria nomina_: Marcus Aurelius Sinicius Numerii Filius Brutus
   Commodus.
 - Currently unaffiliated. Previously:
