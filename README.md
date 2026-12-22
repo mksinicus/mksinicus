@@ -3,8 +3,10 @@
 - *mksinicus* stands for Marcus Sinicius Commodus. In full, late imperial
   style _tria nomina_: Marcus Aurelius Sinicius Numerii Filius Brutus
   Commodus.
-- Currently unaffiliated. M.A. in Linguistics, the Chinese University of Hong
-  Kong. B.A. in Linguistics, Shanghai International Studies University.
+- Currently unaffiliated. Previously:
+  - M.A. in Linguistics, the Chinese University of Hong
+  Kong.
+  - B.A. in Linguistics, Shanghai International Studies University.
 - Syntactician. A Latinist I am by avocation. An ingénieur I am at heart.
 - Programming-ish languages (by usage): Nushell, Typst, Python, SCSS, GNU/R,
   Rust, LaTeX
